@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shredit"
+version = "1.0.0"
+description = "Secure delete files and folders: overwrite, rename, remove - with an audit log."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Hassan Elsayed", email = "acc.hassan.2012@gmail.com" }]
+keywords = ["windows", "secure-delete", "shred", "privacy", "erase", "cli", "tkinter"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Win32 (MS Windows)",
+  "Environment :: X11 Applications",
+  "Intended Audience :: End Users/Desktop",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: Microsoft :: Windows",
+  "Programming Language :: Python :: 3",
+  "Topic :: Utilities",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/hassanelsayed91/shredit"
+Issues = "https://github.com/hassanelsayed91/shredit/issues"
+Changelog = "https://github.com/hassanelsayed91/shredit/blob/main/CHANGELOG.md"
+
+[project.scripts]
+shredit = "shredit.cli:main"
+
+[tool.setuptools]
+packages = ["shredit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
